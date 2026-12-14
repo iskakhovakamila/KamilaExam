@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reymonta Logistics — Project Presentation</title>
+<style>
+:root{--ink:#172b3a;--muted:#607482;--accent:#e76f35;--pale:#f2f6f7;--line:#dce5e8}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;font-family:Arial,Helvetica,sans-serif;background:#e9eff1;color:var(--ink)}
+.deck{height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+.slide{display:none;position:relative;width:min(1120px,96vw);height:min(700px,88vh);min-height:500px;background:#fff;border-radius:20px;box-shadow:0 20px 60px #19374620;padding:68px 78px 76px;overflow:hidden}
+.slide.active{display:flex;flex-direction:column;justify-content:center}
+.slide:after{content:"";position:absolute;right:-110px;top:-150px;width:330px;height:330px;border-radius:50%;background:#fce9df;z-index:0}
+.slide>*{position:relative;z-index:1}
+.kicker{font-size:13px;text-transform:uppercase;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.04;letter-spacing:-2px;margin:0 0 22px;max-width:850px}
+h2{font-size:clamp(34px,4vw,48px);letter-spacing:-1.3px;margin:0 0 28px}
+p{font-size:20px;line-height:1.55;color:var(--muted);max-width:850px;margin:0 0 18px}
+.subtitle{font-size:25px;max-width:720px}
+.small{font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:8px}
+.tile{padding:20px 22px;background:var(--pale);border-radius:14px;border:1px solid var(--line)}
+.tile h3{margin:0 0 8px;font-size:20px}.tile p{font-size:16px;margin:0;line-height:1.45}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
+.step{border-top:4px solid var(--accent);background:var(--pale);padding:18px 15px;border-radius:0 0 12px 12px}
+.num{font-size:13px;color:var(--accent);font-weight:bold;letter-spacing:1px}.step h3{font-size:18px;margin:10px 0}.step p{font-size:15px;margin:0}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pill{background:#fff1e9;color:#a94c21;border-radius:30px;padding:10px 15px;font-weight:700;font-size:14px}
+ul{padding-left:22px;margin:0;color:var(--muted);font-size:19px;line-height:1.65}
+.two{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center}
+.callout{background:var(--ink);color:#fff;padding:30px;border-radius:16px}
+.callout p{color:#d7e1e5;font-size:17px}.callout strong{color:#fff}
+a{color:var(--accent);text-decoration:none;font-weight:700}
+.footer{position:absolute!important;bottom:28px;left:78px;right:78px;display:flex;justify-content:space-between;color:#91a1a9;font-size:13px}
+.controls{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:#fff;padding:8px 12px;border-radius:30px;box-shadow:0 8px 30px #19374620;z-index:5}
+button{border:0;background:var(--ink);color:#fff;padding:10px 16px;border-radius:22px;cursor:pointer;font-size:14px}
+button:disabled{opacity:.35;cursor:default}.count{font-size:13px;color:var(--muted);min-width:48px;text-align:center}
+.progress{position:fixed;bottom:0;left:0;height:4px;background:var(--accent);width:0;transition:width .2s;z-index:6}
+@media(max-width:700px){.deck{padding:10px}.slide{width:100%;height:calc(100vh - 85px);min-height:0;padding:38px 26px 65px;border-radius:14px}.grid,.two{grid-template-columns:1fr}.steps{grid-template-columns:repeat(2,1fr)}h1{font-size:43px}h2{font-size:32px}p,ul{font-size:17px}.footer{left:26px;right:26px;bottom:18px}.callout{padding:20px}}
+</style>
+</head>
+<body>
+<div class="deck">
+<section class="slide active">
+ <div class="kicker">Web Communication Project</div>
+ <h1>Reymonta Logistics</h1>
+ <p class="subtitle">Moving Your Business Forward, Anywhere.</p>
+ <p>A corporate website concept for a logistics company offering freight and cargo solutions.</p>
+ <div class="pills"><span class="pill">Public and Corporate Communication Course</span><span class="pill">Matricula: 89121A</span></div>
+ <div class="footer"><span>Project by Kamila Iskakhova</span><span>01 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">01 — Project idea</div><h2>What is the project about?</h2>
+ <p>Reymonta Logistics is a website concept for a company that helps businesses transport goods safely and efficiently.</p>
+ <div class="grid">
+  <div class="tile"><h3>Purpose</h3><p>Present logistics services and make it easy for potential clients to request shipping information.</p></div>
+  <div class="tile"><h3>Target audience</h3><p>Businesses, e-commerce stores, manufacturers and companies that need reliable cargo transportation.</p></div>
+  <div class="tile"><h3>Main message</h3><p>Fast, safe and cost-effective freight solutions by road, sea and air.</p></div>
+  <div class="tile"><h3>Website goal</h3><p>Build trust, explain the service process and encourage visitors to contact the company.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>02 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">02 — Website structure</div><h2>What can visitors find?</h2>
+ <div class="grid">
+  <div class="tile"><h3>Home</h3><p>Company introduction, key benefits and quick links to the main actions.</p></div>
+  <div class="tile"><h3>Services</h3><p>Road freight, sea freight, air freight and warehousing.</p></div>
+  <div class="tile"><h3>About</h3><p>Company mission and commitments: speed, transparency, safe handling and fair pricing.</p></div>
+  <div class="tile"><h3>Tracking & Reviews</h3><p>A shipment tracking demo and customer testimonials.</p></div>
+  <div class="tile"><h3>Get a Quote</h3><p>A calculator that estimates a shipment price using several inputs.</p></div>
+  <div class="tile"><h3>Contact</h3><p>Contact details and a form for visitors who need more information.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>03 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">03 — Services</div><h2>Four logistics solutions</h2>
+ <div class="grid">
+  <div class="tile"><h3>01 · Road freight</h3><p>Full and partial truckloads across Europe, supported by a GPS-tracked fleet.</p></div>
+  <div class="tile"><h3>02 · Sea freight</h3><p>Full-container and less-than-container shipping through major ports.</p></div>
+  <div class="tile"><h3>03 · Air freight</h3><p>Express transportation for urgent, valuable and time-sensitive cargo.</p></div>
+  <div class="tile"><h3>04 · Warehousing</h3><p>Storage, inventory management, packing and distribution services.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>04 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">04 — Interactive features</div><h2>More than an information page</h2>
+ <div class="two">
+  <div><ul>
+   <li><strong>Shipment tracking:</strong> visitors can test demo tracking codes RL-1001, RL-2002 and RL-3003.</li>
+   <li><strong>Quote calculator:</strong> estimates a price based on shipping method, weight, distance and express delivery.</li>
+   <li><strong>Testimonials slider:</strong> displays customer reviews with navigation controls.</li>
+   <li><strong>Contact form:</strong> checks required fields and email format.</li>
+   <li><strong>Newsletter:</strong> provides a simple subscription interface.</li>
+  </ul></div>
+  <div class="callout"><p><strong>Designed around user actions</strong></p><p>The main interactive elements help visitors explore the service, estimate a cost or find a way to contact the company.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>05 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">05 — User journey</div><h2>How the process works</h2>
+ <p>The website presents a clear four-step shipping journey:</p>
+ <div class="steps">
+  <div class="step"><div class="num">STEP 01</div><h3>Request a quote</h3><p>Share what needs to be shipped, where and when.</p></div>
+  <div class="step"><div class="num">STEP 02</div><h3>Pickup</h3><p>The logistics team collects the cargo.</p></div>
+  <div class="step"><div class="num">STEP 03</div><h3>Track</h3><p>Follow the shipment using a tracking number.</p></div>
+  <div class="step"><div class="num">STEP 04</div><h3>Delivery</h3><p>The goods arrive at their destination.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>06 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">06 — Design & technology</div><h2>How the website was built</h2>
+ <div class="two">
+  <div><ul>
+   <li><strong>HTML5</strong> — page structure and content.</li>
+   <li><strong>CSS3</strong> — layout, responsive styling, animations, Flexbox and Grid.</li>
+   <li><strong>JavaScript</strong> — interactive elements and dynamic behaviour.</li>
+   <li><strong>IntersectionObserver</strong> — scroll-triggered effects and animated counters.</li>
+   <li><strong>Google Fonts</strong> — Poppins typography.</li>
+   <li><strong>GitHub Pages</strong> — website hosting and publication.</li>
+  </ul></div>
+  <div class="callout"><p><strong>Responsive design</strong></p><p>The layout adapts to desktop, tablet and mobile screens. Navigation becomes a mobile menu on smaller devices, and content sections adjust to the available width.</p></div>
+ </div>
+ <div class="footer"><span>Reymonta Logistics</span><span>07 / 08</span></div>
+</section>
+<section class="slide">
+ <div class="kicker">07 — Conclusion</div><h2>A practical corporate website concept</h2>
+ <p>Reymonta Logistics combines company information, service descriptions and interactive tools in one clear website experience.</p>
+ <div class="grid">
+  <div class="tile"><h3>What the project demonstrates</h3><p>Structuring web content, creating responsive layouts and adding JavaScript interactions.</p></div>
+  <div class="tile"><h3>Possible improvements</h3><p>Connect tracking to a real logistics database, process quote requests on a server and integrate a working contact form.</p></div>
+ </div>
+ <p style="margin-top:24px"><strong>Explore the website:</strong> <a href="https://iskakhovakamila.github.io/KamilaExam/" target="_blank" rel="noopener">Reymonta Logistics — Live Website</a></p>
+ <p class="small">Note: tracking, price estimates and contact details are demonstration content; the contact form does not send messages to a company inbox.</p>
+ <div class="footer"><span>Thank you for your attention</span><span>08 / 08</span></div>
+</section>
+</div>
+<div class="controls"><button id="prev" aria-label="Previous slide">←</button><span class="count" id="count">1 / 8</span><button id="next" aria-label="Next slide">Next →</button></div>
+<div class="progress" id="progress"></div>
+<script>
+const slides=[...document.querySelectorAll('.slide')];let current=0;
+const prev=document.getElementById('prev'),next=document.getElementById('next'),count=document.getElementById('count'),progress=document.getElementById('progress');
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));count.textContent=`${current+1} / ${slides.length}`;prev.disabled=current===0;next.disabled=current===slides.length-1;progress.style.width=((current+1)/slides.length*100)+'%';history.replaceState(null,'','#'+(current+1));}
+prev.addEventListener('click',()=>show(current-1));next.addEventListener('click',()=>show(current+1));
+document.addEventListener('keydown',e=>{if(['ArrowRight',' ','PageDown'].includes(e.key)){e.preventDefault();show(current+1)}if(['ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();show(current-1)}});
+let startX=0;document.addEventListener('touchstart',e=>startX=e.changedTouches[0].screenX,{passive:true});document.addEventListener('touchend',e=>{let dx=e.changedTouches[0].screenX-startX;if(Math.abs(dx)>60)show(current+(dx<0?1:-1));},{passive:true});
+const hash=parseInt(location.hash.slice(1),10);if(hash>0&&hash<=slides.length)show(hash-1);else show(0);
+</script>
+</body></html>
