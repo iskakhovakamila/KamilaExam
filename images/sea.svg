@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#e8f0fa"/>
+  <circle cx="70" cy="55" r="24" fill="#f9b45c"/>
+  <!-- containers -->
+  <g stroke="#ffffff" stroke-width="2">
+    <rect x="110" y="100" width="50" height="30" fill="#f28c28"/>
+    <rect x="160" y="100" width="50" height="30" fill="#1d4e89"/>
+    <rect x="210" y="100" width="50" height="30" fill="#2a9d8f"/>
+    <rect x="135" y="70" width="50" height="30" fill="#1d4e89"/>
+    <rect x="185" y="70" width="50" height="30" fill="#f28c28"/>
+  </g>
+  <rect x="275" y="80" width="30" height="50" fill="#ffffff" stroke="#0b2545" stroke-width="3"/>
+  <!-- hull -->
+  <path d="M70 130 H340 L310 175 H95 Z" fill="#0b2545"/>
+  <rect x="95" y="140" width="230" height="6" fill="#f28c28"/>
+  <!-- water -->
+  <path d="M0 175 Q25 165 50 175 T100 175 T150 175 T200 175 T250 175 T300 175 T350 175 T400 175 V240 H0 Z" fill="#4f86c6"/>
+  <path d="M0 200 Q25 190 50 200 T100 200 T150 200 T200 200 T250 200 T300 200 T350 200 T400 200 V240 H0 Z" fill="#1d4e89"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400">
+  <rect width="500" height="400" rx="28" fill="#0b2545"/>
+  <!-- globe -->
+  <circle cx="250" cy="200" r="130" fill="#1d4e89"/>
+  <g fill="none" stroke="#4f86c6" stroke-width="2">
+    <ellipse cx="250" cy="200" rx="130" ry="45"/>
+    <ellipse cx="250" cy="200" rx="60" ry="130"/>
+    <line x1="120" y1="200" x2="380" y2="200"/>
+    <line x1="250" y1="70" x2="250" y2="330"/>
+  </g>
+  <!-- route -->
+  <path d="M150 260 Q200 120 300 150 T360 110" fill="none" stroke="#f28c28" stroke-width="5" stroke-dasharray="12 8" stroke-linecap="round"/>
+  <!-- pins -->
+  <g>
+    <path d="M150 260 c-14 0 -22 -10 -22 -20 c0 -14 22 -34 22 -34 s22 20 22 34 c0 10 -8 20 -22 20 Z" fill="#ffffff" transform="translate(0 -6)"/>
+    <circle cx="150" cy="232" r="7" fill="#f28c28"/>
+    <path d="M360 110 c-14 0 -22 -10 -22 -20 c0 -14 22 -34 22 -34 s22 20 22 34 c0 10 -8 20 -22 20 Z" fill="#f28c28" transform="translate(0 -6)"/>
+    <circle cx="360" cy="82" r="7" fill="#ffffff"/>
+  </g>
+  <!-- box -->
+  <g transform="translate(270 255)">
+    <path d="M0 20 L40 0 L80 20 L40 40 Z" fill="#f9c78a"/>
+    <path d="M0 20 L40 40 V85 L0 65 Z" fill="#f2b366"/>
+    <path d="M80 20 L40 40 V85 L80 65 Z" fill="#d9944a"/>
+    <path d="M20 10 L60 30 V45" fill="none" stroke="#a8641c" stroke-width="3"/>
+  </g>
+</svg>

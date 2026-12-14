@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <rect width="400" height="240" fill="#e8f0fa"/>
+  <g fill="#ffffff">
+    <ellipse cx="80" cy="60" rx="40" ry="14"/><ellipse cx="105" cy="52" rx="25" ry="14"/>
+    <ellipse cx="320" cy="180" rx="45" ry="15"/><ellipse cx="295" cy="172" rx="25" ry="14"/>
+  </g>
+  <g transform="rotate(-12 200 120)">
+    <!-- body -->
+    <path d="M80 120 Q90 105 120 105 H300 Q335 105 345 120 Q335 135 300 135 H120 Q90 135 80 120 Z" fill="#ffffff" stroke="#0b2545" stroke-width="3"/>
+    <path d="M300 107 Q330 108 342 120 H300 Z" fill="#bfe0ff"/>
+    <!-- wings -->
+    <path d="M180 120 L240 120 L170 185 L145 185 Z" fill="#0b2545"/>
+    <path d="M180 120 L240 120 L170 60 L150 60 Z" fill="#1d4e89"/>
+    <!-- tail -->
+    <path d="M95 112 L80 70 L100 70 L125 106 Z" fill="#f28c28"/>
+    <rect x="130" y="124" width="160" height="5" fill="#f28c28"/>
+    <g fill="#1d4e89"><circle cx="150" cy="116" r="4"/><circle cx="170" cy="116" r="4"/><circle cx="250" cy="116" r="4"/><circle cx="270" cy="116" r="4"/></g>
+  </g>
+</svg>

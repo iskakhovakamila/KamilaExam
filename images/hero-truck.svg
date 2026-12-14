@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1d4e89"/>
+      <stop offset="1" stop-color="#4f86c6"/>
+    </linearGradient>
+    <linearGradient id="trailer" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe7f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="28" fill="url(#sky)"/>
+  <!-- sun -->
+  <circle cx="480" cy="90" r="42" fill="#f9b45c" opacity="0.9"/>
+  <!-- hills -->
+  <path d="M0 260 Q120 190 240 250 T480 240 T600 230 V420 H0 Z" fill="#163d6b"/>
+  <path d="M0 290 Q150 240 300 285 T600 270 V420 H0 Z" fill="#0f2f55"/>
+  <!-- road -->
+  <rect x="0" y="320" width="600" height="100" fill="#26303d"/>
+  <g fill="#f2c94c">
+    <rect x="20" y="366" width="60" height="8" rx="4"/>
+    <rect x="130" y="366" width="60" height="8" rx="4"/>
+    <rect x="240" y="366" width="60" height="8" rx="4"/>
+    <rect x="350" y="366" width="60" height="8" rx="4"/>
+    <rect x="460" y="366" width="60" height="8" rx="4"/>
+  </g>
+  <!-- trailer -->
+  <rect x="70" y="190" width="300" height="130" rx="8" fill="url(#trailer)"/>
+  <rect x="70" y="290" width="300" height="12" fill="#f28c28"/>
+  <text x="220" y="250" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="30" fill="#0b2545">REYMONTA</text>
+  <text x="220" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" letter-spacing="6" fill="#f28c28">LOGISTICS</text>
+  <!-- cab -->
+  <path d="M380 220 H450 L500 265 V320 H380 Z" fill="#f28c28"/>
+  <path d="M395 232 H445 L482 266 H395 Z" fill="#bfe0ff"/>
+  <rect x="380" y="300" width="125" height="20" fill="#d9731a"/>
+  <rect x="495" y="285" width="12" height="10" rx="2" fill="#fff6c2"/>
+  <!-- wheels -->
+  <g>
+    <circle cx="130" cy="325" r="24" fill="#1a1a1a"/><circle cx="130" cy="325" r="10" fill="#9aa5b1"/>
+    <circle cx="190" cy="325" r="24" fill="#1a1a1a"/><circle cx="190" cy="325" r="10" fill="#9aa5b1"/>
+    <circle cx="320" cy="325" r="24" fill="#1a1a1a"/><circle cx="320" cy="325" r="10" fill="#9aa5b1"/>
+    <circle cx="455" cy="325" r="24" fill="#1a1a1a"/><circle cx="455" cy="325" r="10" fill="#9aa5b1"/>
+  </g>
+  <!-- speed lines -->
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.6">
+    <line x1="20" y1="215" x2="55" y2="215"/>
+    <line x1="10" y1="245" x2="55" y2="245"/>
+    <line x1="25" y1="275" x2="55" y2="275"/>
+  </g>
+</svg>
